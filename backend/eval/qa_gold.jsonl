@@ -1,0 +1,18 @@
+{"id": "q01", "question": "What is the main difference between thread context switching and process context switching?", "expected_doc": "OS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q02", "question": "Which component of an operating system is the only way a process transitions from user mode to kernel mode?", "expected_doc": "OS_Full_Notes.pdf", "type": "factual"}
+{"id": "q03", "question": "What are the four necessary conditions for deadlock to occur?", "expected_doc": "OS_Full_Notes.pdf", "type": "factual"}
+{"id": "q04", "question": "How does aging solve starvation in priority scheduling?", "expected_doc": "OS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q05", "question": "What is Belady's anomaly and which page replacement algorithm exhibits it?", "expected_doc": "OS_Full_Notes.pdf", "type": "factual"}
+{"id": "q06", "question": "How does a Translation Look-aside Buffer (TLB) speed up paging?", "expected_doc": "OS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q07", "question": "What is the difference between an orphan process and a zombie process?", "expected_doc": "OS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q08", "question": "What are the two techniques mentioned for handling thrashing?", "expected_doc": "OS_Full_Notes.pdf", "type": "factual"}
+{"id": "q09", "question": "What are the three levels of the DBMS three-schema architecture?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "factual"}
+{"id": "q10", "question": "How do you convert a multivalued attribute from an ER diagram into the relational model?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "factual"}
+{"id": "q11", "question": "What is the difference between WHERE and HAVING in SQL?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q12", "question": "What is the difference between 3NF and BCNF?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q13", "question": "What are the three anomalies caused by data redundancy in unnormalized databases?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "factual"}
+{"id": "q14", "question": "How does the shadow-copy recovery scheme implement atomicity and durability?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q15", "question": "What is the difference between dense and sparse indexing?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q16", "question": "How does the CAP theorem classify MongoDB versus Apache Cassandra?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "factual"}
+{"id": "q17", "question": "What is the difference between horizontal partitioning (sharding) and vertical partitioning?", "expected_doc": "DBMS_Full_Notes.pdf", "type": "conceptual"}
+{"id": "q18", "question": "What is the maximum number of replicas allowed in a Raft consensus group?", "expected_doc": null, "type": "unanswerable"}

@@ -566,6 +566,17 @@ MongoDB Atlas stores application records separately from these local Docker volu
 
 ---
 
+## Evaluation & Benchmarks
+
+A lightweight offline evaluation harness (`backend/eval/eval_rag.py`) measures corpus ingestion, ChromaDB retrieval quality (`Recall@K`, `MRR@K`), and retrieval latency (`p50`/`p95`) against a fixed ground-truth question set (`backend/eval/qa_gold.jsonl`).
+
+### Run the Evaluation
+
+From the `backend/` directory:
+
+```bash
+python eval/eval_rag.py --top-k 5 --out eval/report.json
+
 ## Future Improvements
 
 Possible future enhancements include:
