@@ -576,6 +576,9 @@ From the `backend/` directory:
 
 ```bash
 python eval/eval_rag.py --top-k 5 --out eval/report.json
+```
+
+---
 
 ## Future Improvements
 
